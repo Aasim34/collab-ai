@@ -1,0 +1,155 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "HackMate AI",
+      "persona": "E1 - The Anti-AI Designer",
+      "tone": "Electric, Intelligent, Proactive, High-Velocity",
+      "archetype": "Electric & Neon (The Future)",
+      "theme_mode": "dark"
+    },
+    "typography": {
+      "font_family": {
+        "heading": "Chivo, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-black tracking-tight",
+        "h2": "text-3xl font-bold tracking-tight",
+        "h3": "text-2xl font-bold tracking-tight",
+        "p": "text-base leading-relaxed text-muted-foreground",
+        "mono_sm": "text-xs font-mono text-muted-foreground",
+        "mono_base": "text-sm font-mono"
+      },
+      "rules": "Headings must be 'Chivo'. Use 'JetBrains Mono' for all data, logs, and transcription text. Body text is 'Inter'. NEVER use Inter for Headings."
+    },
+    "colors": {
+      "palette": {
+        "background": "#050505",
+        "foreground": "#FAFAFA",
+        "card": "#0A0A0B",
+        "card_foreground": "#FAFAFA",
+        "popover": "#0A0A0B",
+        "popover_foreground": "#FAFAFA",
+        "primary": "#00F0FF",
+        "primary_foreground": "#000000",
+        "secondary": "#7000FF",
+        "secondary_foreground": "#FAFAFA",
+        "muted": "#18181b",
+        "muted_foreground": "#a1a1aa",
+        "accent": "#18181b",
+        "accent_foreground": "#FAFAFA",
+        "destructive": "#FF2E2E",
+        "destructive_foreground": "#FAFAFA",
+        "border": "#27272a",
+        "input": "#27272a",
+        "ring": "#00F0FF"
+      },
+      "gradients": {
+        "hero_glow": "radial-gradient(circle at center, rgba(0, 240, 255, 0.15) 0%, rgba(0, 0, 0, 0) 70%)",
+        "active_border": "linear-gradient(90deg, #00F0FF, #7000FF)"
+      },
+      "utility_classes": {
+        "glass_panel": "bg-black/60 backdrop-blur-xl border border-white/10 shadow-2xl",
+        "neon_text": "text-[#00F0FF] drop-shadow-[0_0_10px_rgba(0,240,255,0.5)]"
+      }
+    },
+    "layout": {
+      "spacing_scale": {
+        "container_padding": "p-6 md:p-8 lg:p-12",
+        "section_gap": "gap-8"
+      },
+      "grid_system": {
+        "dashboard_main": "grid grid-cols-1 md:grid-cols-12 gap-6 p-6 h-screen max-h-screen overflow-hidden",
+        "bento_layout": "Use 'The Bento Grid' Mode B. High Density. 100% height utilization."
+      },
+      "radius": {
+        "default": "rounded-md",
+        "button": "rounded-sm",
+        "card": "rounded-lg"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-primary text-primary-foreground hover:bg-primary/90 hover:shadow-[0_0_20px_rgba(0,240,255,0.3)] transition-all duration-300 font-bold tracking-wide uppercase text-xs",
+        "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/90 font-bold tracking-wide uppercase text-xs",
+        "ghost": "hover:bg-white/10 hover:text-white"
+      },
+      "cards": {
+        "base": "bg-card border border-border/50 hover:border-primary/50 transition-colors duration-300",
+        "glass": "bg-black/40 backdrop-blur-md border border-white/10"
+      },
+      "inputs": {
+        "style": "bg-black/50 border-white/10 focus:border-primary focus:ring-1 focus:ring-primary/50 transition-all font-mono"
+      }
+    },
+    "visual_enhancers": {
+      "motion": {
+        "hover_lift": "hover:-translate-y-1 transition-transform duration-300",
+        "pulse_slow": "animate-pulse",
+        "spin_slow": "animate-spin-slow"
+      },
+      "decorations": {
+        "grid_bg": "bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]",
+        "scanline": "pointer-events-none fixed inset-0 bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))] z-50 bg-[length:100%_2px,3px_100%] pointer-events-none opacity-20"
+      }
+    },
+    "assets": {
+      "icons": "Lucide React (Default)",
+      "images": {
+        "avatars": [
+          {
+            "url": "https://images.unsplash.com/photo-1573497620166-aef748c8c792?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHw0fHxkZXZlbG9wZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzEwNzEyMDZ8MA&ixlib=rb-4.1.0&q=85",
+            "category": "user_avatar",
+            "description": "Professional smiling woman, team member"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1620216464122-52de3fcbe32f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwyfHxkZXZlbG9wZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzEwNzEyMDZ8MA&ixlib=rb-4.1.0&q=85",
+            "category": "team_member",
+            "description": "Team member portrait"
+          }
+        ],
+        "backgrounds": [
+          {
+            "url": "https://images.unsplash.com/photo-1764258560300-2346b28b4e7c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGN5YmVyJTIwdGVjaG5vbG9neSUyMGJhY2tncm91bmQlMjBkYXJrfGVufDB8fHx8MTc3MTA3MTIwN3ww&ixlib=rb-4.1.0&q=85",
+            "category": "hero_bg",
+            "description": "Abstract blue glowing lines, cyber tech background"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1761599821310-da0d6356b4f3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGN5YmVyJTIwdGVjaG5vbG9neSUyMGJhY2tncm91bmQlMjBkYXJrfGVufDB8fHx8MTc3MTA3MTIwN3ww&ixlib=rb-4.1.0&q=85",
+            "category": "section_bg",
+            "description": "Green digital pattern matrix style"
+          }
+        ]
+      }
+    },
+    "accessibility": {
+      "rules": [
+        "Ensure text contrast ratio of 4.5:1 minimum.",
+        "Interactive elements must have focus states (ring-2 ring-primary).",
+        "Do not rely on color alone for status (use icons + text).",
+        "All images must have alt text."
+      ]
+    },
+    "instructions_to_main_agent": [
+      "1. INSTALLATION: Run 'yarn add @fontsource/chivo @fontsource/inter @fontsource/jetbrains-mono lucide-react sonner clsx tailwind-merge framer-motion'.",
+      "2. SETUP: Configure tailwind.config.js with the colors and fonts defined above.",
+      "3. STRUCTURE: Create a Dashboard Layout. Left sidebar (Project Context), Center (Transcription Stream + AI Feed), Right (Tasks + Actions).",
+      "4. VIBE: Implement the 'Scanline' and 'Grid BG' from visual_enhancers globally or on the dashboard container to give it that 'Hackathon Term' feel.",
+      "5. COMPONENTS: Use standard Shadcn components but override their styles using the 'utility_classes' defined. Make cards semi-transparent (glassmorphism).",
+      "6. DATA: Use the provided image URLs for avatars. Use the background images for the landing or empty states.",
+      "7. CRITICAL: The transcription stream should look like a code terminal or a chat log (Monospace font, high density).",
+      "8. MODE SWITCHER: Create a prominent toggle for 'Brainstorm / Code / Debug' that changes the accent color or layout density.",
+      "9. TESTID: Add data-testid to all interactive elements."
+    ],
+    "universal_guidelines": [
+      "Don't make generic centered layouts.",
+      "Create depth through layered design elements with z-index hierarchy.",
+      "Use glass-morphism effects with backdrop filters.",
+      "Every interaction needs micro-animations.",
+      "Use 2-3x more spacing than feels comfortable (except in the dense dashboard view).",
+      "Never use AI assistant Emoji characters.",
+      "Use sonner for toasts."
+    ]
+  }
+}
